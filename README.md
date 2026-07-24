@@ -1,3 +1,9 @@
+
+
+## 🔗 Explore the App
+
+[**Click here to explore parametric-arch-config**](https://zfryrgnci.github.io/parametric-arch-config)
+
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Active-success.svg?style=for-the-badge" alt="Status" />
   <img src="https://img.shields.io/badge/Tech-React_Three_Fiber-blue.svg?style=for-the-badge" alt="Tech" />
